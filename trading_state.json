@@ -4,7 +4,7 @@
     "8635569997"
   ],
   "tg_offset": 419999581,
-  "last_scan_date": "2026-12-01",
+  "last_scan_date": "2026-12-02",
   "last_track_date": "2026-12-02",
   "last_missed_scan_notice": "",
   "open_signals": [
@@ -20,6 +20,71 @@
       "stop": 82.7502086620249,
       "target": 87.49728739367636,
       "risk_reward": 0.557
+    },
+    {
+      "symbol": "MDT",
+      "asset_class": "stock",
+      "direction": "long",
+      "signal_date": "2026-12-01",
+      "alerted_at": "2026-12-02T12:26:52+00:00",
+      "score": 97.94,
+      "confidence": 0.0,
+      "entry_max": 93.88362695939736,
+      "stop": 91.82062173433773,
+      "target": 96.46238349072189,
+      "risk_reward": 1.25
+    },
+    {
+      "symbol": "KO",
+      "asset_class": "stock",
+      "direction": "long",
+      "signal_date": "2026-12-01",
+      "alerted_at": "2026-12-02T12:26:54+00:00",
+      "score": 91.5,
+      "confidence": 0.0,
+      "entry_max": 94.52696173572369,
+      "stop": 93.06839710712718,
+      "target": 96.35016752146932,
+      "risk_reward": 1.25
+    },
+    {
+      "symbol": "MSFT",
+      "asset_class": "stock",
+      "direction": "long",
+      "signal_date": "2026-12-01",
+      "alerted_at": "2026-12-02T12:26:56+00:00",
+      "score": 85.6,
+      "confidence": 0.0,
+      "entry_max": 480.25732571513726,
+      "stop": 467.4644304747712,
+      "target": 496.24844476559485,
+      "risk_reward": 1.25
+    },
+    {
+      "symbol": "CL",
+      "asset_class": "stock",
+      "direction": "long",
+      "signal_date": "2026-12-01",
+      "alerted_at": "2026-12-02T12:26:58+00:00",
+      "score": 83.78,
+      "confidence": 0.0,
+      "entry_max": 97.755887346288,
+      "stop": 94.76803755123734,
+      "target": 99.8755118339147,
+      "risk_reward": 0.709
+    },
+    {
+      "symbol": "PGR",
+      "asset_class": "stock",
+      "direction": "long",
+      "signal_date": "2026-12-01",
+      "alerted_at": "2026-12-02T12:27:00+00:00",
+      "score": 82.43,
+      "confidence": 0.0,
+      "entry_max": 228.21016814684734,
+      "stop": 223.62328061771754,
+      "target": 233.6773619696718,
+      "risk_reward": 1.192
     }
   ],
   "history": [
