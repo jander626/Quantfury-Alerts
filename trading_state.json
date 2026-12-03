@@ -4,23 +4,10 @@
     "8635569997"
   ],
   "tg_offset": 419999581,
-  "last_scan_date": "2026-12-02",
-  "last_track_date": "2026-12-02",
+  "last_scan_date": "2026-12-03",
+  "last_track_date": "2026-12-03",
   "last_missed_scan_notice": "",
   "open_signals": [
-    {
-      "symbol": "NEE",
-      "asset_class": "stock",
-      "direction": "long",
-      "signal_date": "2026-11-12",
-      "alerted_at": "2026-11-13T12:23:18+00:00",
-      "score": 87.33,
-      "confidence": 0.0,
-      "entry_max": 85.79937401392532,
-      "stop": 82.7502086620249,
-      "target": 87.49728739367636,
-      "risk_reward": 0.557
-    },
     {
       "symbol": "MDT",
       "asset_class": "stock",
@@ -85,6 +72,19 @@
       "stop": 223.62328061771754,
       "target": 233.6773619696718,
       "risk_reward": 1.192
+    },
+    {
+      "symbol": "WMT",
+      "asset_class": "stock",
+      "direction": "long",
+      "signal_date": "2026-12-02",
+      "alerted_at": "2026-12-03T12:24:00+00:00",
+      "score": 82.42,
+      "confidence": 0.0,
+      "entry_max": 127.51015715141509,
+      "stop": 122.97994761619496,
+      "target": 130.4106809894654,
+      "risk_reward": 0.64
     }
   ],
   "history": [
@@ -1749,6 +1749,28 @@
       "exit_date": "2026-11-25",
       "r_multiple": 0.6223,
       "return_pct": 0.0357,
+      "is_win": true
+    },
+    {
+      "symbol": "NEE",
+      "asset_class": "stock",
+      "direction": "long",
+      "signal_date": "2026-11-12",
+      "alerted_at": "2026-11-13T12:23:18+00:00",
+      "score": 87.33,
+      "confidence": 0.0,
+      "entry_max": 85.79937401392532,
+      "stop": 82.7502086620249,
+      "target": 87.49728739367636,
+      "risk_reward": 0.557,
+      "status": "closed",
+      "outcome": "win",
+      "entry_price": 84.98,
+      "exit_price": 87.49728739367636,
+      "entry_date": "2026-11-13",
+      "exit_date": "2026-12-02",
+      "r_multiple": 0.8256,
+      "return_pct": 0.0286,
       "is_win": true
     }
   ]
