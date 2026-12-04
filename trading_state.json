@@ -4,7 +4,7 @@
     "8635569997"
   ],
   "tg_offset": 419999581,
-  "last_scan_date": "2026-12-03",
+  "last_scan_date": "2026-12-04",
   "last_track_date": "2026-12-04",
   "last_missed_scan_notice": "",
   "open_signals": [
@@ -72,6 +72,32 @@
       "stop": 122.97994761619496,
       "target": 130.4106809894654,
       "risk_reward": 0.64
+    },
+    {
+      "symbol": "GILD",
+      "asset_class": "stock",
+      "direction": "long",
+      "signal_date": "2026-12-03",
+      "alerted_at": "2026-12-04T12:24:54+00:00",
+      "score": 89.1,
+      "confidence": 0.0,
+      "entry_max": 173.07871763210403,
+      "stop": 164.37376078929867,
+      "target": 177.34110973911746,
+      "risk_reward": 0.49
+    },
+    {
+      "symbol": "AAPL",
+      "asset_class": "stock",
+      "direction": "long",
+      "signal_date": "2026-12-03",
+      "alerted_at": "2026-12-04T12:24:56+00:00",
+      "score": 87.7,
+      "confidence": 0.0,
+      "entry_max": 349.1260009632002,
+      "stop": 339.8013363455999,
+      "target": 356.712637507201,
+      "risk_reward": 0.814
     }
   ],
   "history": [
