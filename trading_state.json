@@ -5,7 +5,7 @@
   ],
   "tg_offset": 419999581,
   "last_scan_date": "2026-12-03",
-  "last_track_date": "2026-12-03",
+  "last_track_date": "2026-12-04",
   "last_missed_scan_notice": "",
   "open_signals": [
     {
@@ -32,19 +32,6 @@
       "entry_max": 94.52696173572369,
       "stop": 93.06839710712718,
       "target": 96.35016752146932,
-      "risk_reward": 1.25
-    },
-    {
-      "symbol": "MSFT",
-      "asset_class": "stock",
-      "direction": "long",
-      "signal_date": "2026-12-01",
-      "alerted_at": "2026-12-02T12:26:56+00:00",
-      "score": 85.6,
-      "confidence": 0.0,
-      "entry_max": 480.25732571513726,
-      "stop": 467.4644304747712,
-      "target": 496.24844476559485,
       "risk_reward": 1.25
     },
     {
@@ -1772,6 +1759,28 @@
       "r_multiple": 0.8256,
       "return_pct": 0.0286,
       "is_win": true
+    },
+    {
+      "symbol": "MSFT",
+      "asset_class": "stock",
+      "direction": "long",
+      "signal_date": "2026-12-01",
+      "alerted_at": "2026-12-02T12:26:56+00:00",
+      "score": 85.6,
+      "confidence": 0.0,
+      "entry_max": 480.25732571513726,
+      "stop": 467.4644304747712,
+      "target": 496.24844476559485,
+      "risk_reward": 1.25,
+      "status": "closed",
+      "outcome": "loss",
+      "entry_price": 475.95001,
+      "exit_price": 467.4644304747712,
+      "entry_date": "2026-12-02",
+      "exit_date": "2026-12-03",
+      "r_multiple": -0.6633,
+      "return_pct": -0.0188,
+      "is_win": false
     }
   ]
 }
