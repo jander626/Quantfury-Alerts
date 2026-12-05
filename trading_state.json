@@ -5,7 +5,7 @@
   ],
   "tg_offset": 419999581,
   "last_scan_date": "2026-12-04",
-  "last_track_date": "2026-12-04",
+  "last_track_date": "2026-12-05",
   "last_missed_scan_notice": "",
   "open_signals": [
     {
@@ -33,19 +33,6 @@
       "stop": 93.06839710712718,
       "target": 96.35016752146932,
       "risk_reward": 1.25
-    },
-    {
-      "symbol": "CL",
-      "asset_class": "stock",
-      "direction": "long",
-      "signal_date": "2026-12-01",
-      "alerted_at": "2026-12-02T12:26:58+00:00",
-      "score": 83.78,
-      "confidence": 0.0,
-      "entry_max": 97.755887346288,
-      "stop": 94.76803755123734,
-      "target": 99.8755118339147,
-      "risk_reward": 0.709
     },
     {
       "symbol": "PGR",
@@ -1807,6 +1794,28 @@
       "r_multiple": -0.6633,
       "return_pct": -0.0188,
       "is_win": false
+    },
+    {
+      "symbol": "CL",
+      "asset_class": "stock",
+      "direction": "long",
+      "signal_date": "2026-12-01",
+      "alerted_at": "2026-12-02T12:26:58+00:00",
+      "score": 83.78,
+      "confidence": 0.0,
+      "entry_max": 97.755887346288,
+      "stop": 94.76803755123734,
+      "target": 99.8755118339147,
+      "risk_reward": 0.709,
+      "status": "closed",
+      "outcome": "win",
+      "entry_price": 97.36,
+      "exit_price": 99.8755118339147,
+      "entry_date": "2026-12-02",
+      "exit_date": "2026-12-04",
+      "r_multiple": 0.8419,
+      "return_pct": 0.0248,
+      "is_win": true
     }
   ]
 }
