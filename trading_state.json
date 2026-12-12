@@ -5,7 +5,7 @@
   ],
   "tg_offset": 419999581,
   "last_scan_date": "2026-12-11",
-  "last_track_date": "2026-12-11",
+  "last_track_date": "2026-12-12",
   "last_missed_scan_notice": "",
   "open_signals": [
     {
@@ -33,19 +33,6 @@
       "stop": 164.37376078929867,
       "target": 177.34110973911746,
       "risk_reward": 0.49
-    },
-    {
-      "symbol": "AAPL",
-      "asset_class": "stock",
-      "direction": "long",
-      "signal_date": "2026-12-03",
-      "alerted_at": "2026-12-04T12:24:56+00:00",
-      "score": 87.7,
-      "confidence": 0.0,
-      "entry_max": 349.1260009632002,
-      "stop": 339.8013363455999,
-      "target": 356.712637507201,
-      "risk_reward": 0.814
     }
   ],
   "history": [
@@ -1842,6 +1829,28 @@
       "exit_date": "2026-12-10",
       "r_multiple": -0.8868,
       "return_pct": -0.0205,
+      "is_win": false
+    },
+    {
+      "symbol": "AAPL",
+      "asset_class": "stock",
+      "direction": "long",
+      "signal_date": "2026-12-03",
+      "alerted_at": "2026-12-04T12:24:56+00:00",
+      "score": 87.7,
+      "confidence": 0.0,
+      "entry_max": 349.1260009632002,
+      "stop": 339.8013363455999,
+      "target": 356.712637507201,
+      "risk_reward": 0.814,
+      "status": "closed",
+      "outcome": "loss",
+      "entry_price": 349.1260009632002,
+      "exit_price": 339.8013363455999,
+      "entry_date": "2026-12-04",
+      "exit_date": "2026-12-11",
+      "r_multiple": -1.0,
+      "return_pct": -0.0277,
       "is_win": false
     }
   ]
